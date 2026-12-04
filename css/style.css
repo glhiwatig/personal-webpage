@@ -1,15 +1,12 @@
 html {
     scroll-behavior: smooth;
 }
-
 body {
     margin: 0;
     font-family: 'Poppins', sans-serif;
     background-color: #f5f3ef;
     color: #6B403B;
 }
-
-/* Navigation */
 nav {
     background-color: #AFB8CD;
     padding: 12px 20px;
@@ -19,19 +16,16 @@ nav {
     gap: 15px;
     flex-wrap: wrap;
 }
-
 nav p {
     margin: 0;
     font-size: 13px;
     font-style: italic;
 }
-
 .nav-links {
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
 }
-
 .nav-links a {
     background-color: white;
     color: #6B403B;
@@ -40,8 +34,6 @@ nav p {
     border-radius: 8px;
     font-size: 12px;
 }
-
-/* Welcome */
 header {
     text-align: center;
     padding: 110px 20px;
@@ -50,27 +42,21 @@ header {
     background-size: cover;
     background-position: center;
 }
-
 header h1 {
     font-size: 48px;
     font-weight: 400;
     margin: 0;
 }
-
 header p {
     font-size: 15px;
     font-style: italic;
     margin-top: 15px;
 }
-
-/* Main Content */
 main {
     max-width: 1100px;
     margin: auto;
     padding: 20px;
 }
-
-/* About Me */
 .intro {
     display: flex;
     justify-content: center;
@@ -78,7 +64,6 @@ main {
     gap: 80px;
     margin: 70px 0 100px;
 }
-
 .polaroid {
     width: 350px;
     flex-shrink: 0;
@@ -86,97 +71,77 @@ main {
     padding: 0;
     box-shadow: none;
 }
-
 .polaroid img {
     width: 100%;
     height: auto;
     display: block;
 }
-
 .intro-text {
     max-width: 500px;
 }
-
 .intro-text h2 {
     font-size: 45px;
     font-weight: 400;
     line-height: 1.2;
     margin-bottom: 25px;
 }
-
 .intro-text p {
     font-size: 14px;
     line-height: 1.9;
 }
-
-/* Quote Bar */
 .quote {
     background-color: #AFB8CD;
     text-align: center;
     padding: 15px;
 }
-
 .quote p {
     font-size: 14px;
     font-style: italic;
     margin: 0;
 }
-
-/* Education and Work Experience */
 .info-row {
     display: flex;
     align-items: center;
     gap: 50px;
     margin: 70px 0;
 }
-
 .info-box {
     width: 50%;
 }
-
 .info-box h2 {
     font-size: 32px;
     margin-bottom: 20px;
 }
-
 .info-item {
     background-color: #AFB8CD;
     padding: 12px 18px;
     border-radius: 10px;
     margin-bottom: 10px;
 }
-
 .info-item h3 {
     font-size: 15px;
     margin: 0 0 5px;
 }
-
 .info-item p {
     font-size: 13px;
     margin: 3px 0;
 }
-
 .info-item .date {
     font-size: 12px;
     font-style: italic;
     color: #65613F;
 }
-
 .decoration {
     width: 50%;
     text-align: center;
 }
-
 .decoration img {
     width: 300px;
     max-width: 100%;
 }
-
-/* Career Interests */
 #interests {
     margin: 100px 0;
 }
-
 .section-title {
     background-color: #AFB8CD;
     padding: 15px;
@@ -184,19 +149,16 @@ main {
     font-size: 28px;
     margin-bottom: 10px;
 }
-
 .small-text {
     font-size: 13px;
     font-style: italic;
 }
-
 .interest-row {
     display: flex;
     align-items: center;
     gap: 15px;
     margin-top: 25px;
 }
-
 .interest-card {
     width: 30%;
     background-color: #CCC3D1;
@@ -205,44 +167,35 @@ main {
     padding: 15px;
     text-align: center;
 }
-
 .interest-card:hover {
     background-color: #C1BC77;
 }
-
 .interest-card img {
     width: 100%;
     height: 140px;
     object-fit: contain;
 }
-
 .interest-card h3 {
     font-size: 14px;
     font-weight: 500;
 }
-
 .interest-description {
     width: 40%;
     padding: 15px;
 }
-
 .interest-description p {
     font-size: 13px;
     font-style: italic;
     line-height: 1.8;
 }
-
-/* Currently Exploring */
 .exploring {
     margin-top: 35px;
     text-align: center;
 }
-
 .exploring h3 {
     font-size: 17px;
     font-weight: 500;
 }
-
 .exploring span {
     display: inline-block;
     background-color: #CCC3D1;
@@ -251,23 +204,18 @@ main {
     margin: 5px;
     font-size: 12px;
 }
-
-/* Fall Courses */
 #courses {
     margin: 90px 0;
 }
-
 .table-container {
     overflow-x: auto;
 }
-
 table {
     width: 100%;
     min-width: 850px;
     border-collapse: separate;
     border-spacing: 10px;
 }
-
 th, td {
     border: 1px solid #6B403B;
     border-radius: 8px;
@@ -275,32 +223,25 @@ th, td {
     text-align: center;
     font-size: 12px;
 }
-
 th {
     background-color: #D8A4AF;
     font-weight: bold;
 }
-
 td {
     background-color: #F7DDD5;
 }
-
-/* Footer */
 footer {
     background-color: #F7DDD5;
     text-align: center;
     padding: 35px 20px;
 }
-
 footer h3 {
     font-size: 17px;
     font-weight: 500;
 }
-
 footer p {
     font-size: 13px;
 }
-
 footer a {
     display: inline-block;
     background-color: #D8A4AF;
@@ -311,55 +252,42 @@ footer a {
     margin: 15px;
     font-size: 13px;
 }
-
 footer a:hover {
     background-color: #6B403B;
 }
-
-/* Small Screens */
 @media (max-width: 700px) {
     nav {
         justify-content: center;
     }
-
     .nav-links {
         justify-content: center;
     }
-
     header {
         padding: 70px 20px;
     }
-
     header h1 {
         font-size: 36px;
     }
-
     .intro, .info-row, .interest-row {
         flex-direction: column;
     }
-
     .intro {
         gap: 30px;
         margin: 40px 0 60px;
     }
-
     .polaroid {
         width: 85%;
         max-width: 350px;
     }
-
     .intro-text h2 {
         font-size: 35px;
     }
-
     .info-box, .decoration {
         width: 100%;
     }
-
     .experience .decoration {
         order: 2;
     }
-
     .interest-card, .interest-description {
         width: 85%;
     }
